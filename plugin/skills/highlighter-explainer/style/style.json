@@ -1,0 +1,11 @@
+{
+  "slug": "highlighter-explainer",
+  "en": "Highlighter Explainer",
+  "cn": "荧光笔解说",
+  "based_on": "news-package",
+  "borrows": ["marker-paper", "dataviz"],
+  "library_version": "439b98a",
+  "created": "2026-12-02",
+  "line": "A flat editorial explainer on cream paper: yellow-highlighted headlines, ink-outlined cards with hard shadows, a red pen that circles and stamps, and a ticker band along the bottom.",
+  "line_cn": "奶油色纸面上的扁平新闻解说：荧光黄标题、带硬阴影的描边卡片、红笔圈注与印章，底部滚动条。"
+}

@@ -1,0 +1,7 @@
+Desi Toy Cartoon 3D demo — credits and licences
+
+Soundtrack: the reference video's audio, supplied by the user at build time (not included). Rights: the user's responsibility.
+Font: Lilita One, SIL Open Font License 1.1 (from the Lemo-Opuscar library, core/fonts/OFL.md).
+Software: three.js r170 (MIT), including RoomEnvironment and post-processing add-ons; Lemo-Opuscar core tools
+(/core/lib.js, /core/three/post.js, core/render/*; MIT, see the library's LICENSE); FFmpeg (LGPL/GPL).
+Everything else (characters, sets, props, textures, titles) was made in code for this film.

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pastel Lab Explainer</title>
+<link rel="stylesheet" href="/core/fonts/fonts.css">
+<style>
+@font-face{font-family:'Baloo 2';src:url(fonts/Baloo2.ttf) format('truetype');font-weight:400 800;font-display:block}
+html,body{margin:0;padding:0;overflow:hidden;background:#000}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;font-family:'Fredoka','Baloo 2',sans-serif;color:#2d3436;background:linear-gradient(160deg,#e6f7f8 0%,#f1e9fb 52%,#fff6d8 100%)}
+.lil{font-family:'Lilita One','Baloo 2',sans-serif;font-weight:400}
+[data-lang=hi] .lil{font-family:'Baloo 2',sans-serif;font-weight:800}
+[data-lang=hi] #stage{font-family:'Baloo 2','Fredoka',sans-serif}
+.sym{position:absolute;left:0;top:0;font-family:'Fredoka';font-weight:600;opacity:.13;white-space:nowrap}
+.blob{position:absolute;left:0;top:0;border-radius:50%;filter:blur(70px);opacity:.45}
+/* devices */
+.device{position:absolute;left:0;top:0;background:#1f1b3d;box-shadow:0 30px 70px rgba(60,40,140,.3),inset 0 0 0 3px #3d3570}
+.device .scr{position:absolute;overflow:hidden;background:#fff}
+.device .notch{position:absolute;left:50%;top:22px;width:110px;height:26px;margin-left:-55px;background:#1f1b3d;border-radius:20px;z-index:5}
+.device.laptop .base{position:absolute;height:26px;background:linear-gradient(#d9d6ee,#b9b4d8);border-radius:0 0 26px 26px;box-shadow:0 18px 30px rgba(60,40,140,.25)}
+.device .ov{position:absolute;left:0;top:0;transform-origin:0 0;z-index:4}
+.mock{position:absolute;left:0;top:0;background:#fbfaff;overflow:hidden}
+.tap{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(255,255,255,.55);border:5px solid #6c5ce7;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.ring{position:absolute;border-radius:50%;border:5px solid #6c5ce7}
+.hl{position:absolute;border:6px solid #ff7675;border-radius:16px;box-shadow:0 0 0 6px rgba(255,118,117,.22)}
+.lens{position:absolute;left:0;top:0;border-radius:50%;border:10px solid #fff;box-shadow:0 18px 40px rgba(60,40,140,.3),0 0 0 6px #6c5ce7;background:#fff}
+.lline{position:absolute;left:0;top:0;height:6px;background:#6c5ce7;border-radius:3px;transform-origin:0 50%}
+.ldot{position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#6c5ce7;border:4px solid #fff}
+/* presenter */
+.pres{position:absolute;left:0;top:0}
+.pres.cut img{height:100%;filter:drop-shadow(0 0 0 #fff) drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 24px 30px rgba(60,40,140,.28))}
+.pres.bubble{border-radius:50%;overflow:hidden;background:linear-gradient(160deg,#d9fff3,#f1efff);border:10px solid #fff;box-shadow:0 0 0 6px #6c5ce7,0 18px 40px rgba(60,40,140,.3)}
+.pres.bubble img{position:absolute;left:50%;top:6%;height:150%;transform:translateX(-50%)}
+/* text pieces */
+.pill{position:absolute;white-space:nowrap;border-radius:999px;padding:12px 28px;font-weight:600;box-shadow:0 7px 0 #dcd6ff,0 12px 26px rgba(80,60,160,.12)}
+.card{position:absolute;background:#fff;border-radius:30px;box-shadow:0 9px 0 #e3defa,0 18px 36px rgba(80,60,160,.13)}
+.kicker{position:absolute;white-space:nowrap;color:#fff;border-radius:999px;padding:8px 24px;font-size:28px;font-weight:600;letter-spacing:3px}
+.head{position:absolute;white-space:nowrap;line-height:1.05;text-shadow:0 5px 0 #fff,0 9px 0 rgba(108,92,231,.18)}
+.head .w{display:inline-block;transform-origin:50% 80%}
+.dnode{position:absolute;width:200px;text-align:center}
+.dnode .ic{width:150px;height:150px;margin:0 auto;border-radius:40px;background:#fff;border:7px solid #cfc9f5;display:flex;align-items:center;justify-content:center;font-size:76px;box-shadow:0 9px 0 #dcd6ff}
+.dnode .lb{margin-top:16px;font-size:30px;font-weight:600;line-height:1.1}
+.bar{position:absolute;border-radius:18px;display:flex;align-items:center;justify-content:flex-end;box-shadow:0 7px 0 rgba(0,0,0,.08)}
+.bar .v{color:#fff;font-size:40px;padding:0 20px;white-space:nowrap}
+#cap{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:rgba(36,30,70,.86);color:#fff;font-weight:600;font-size:36px;padding:10px 32px;border-radius:22px;white-space:nowrap}
+.bubble{position:absolute;left:0;top:0;background:#fff;border-radius:26px;padding:10px 24px;font-weight:600;font-size:34px;white-space:nowrap;box-shadow:0 6px 0 #dcd6ff}
+.conf{position:absolute;left:0;top:0}
+.wipe{position:absolute;left:0;top:-900px;width:900px;height:3000px}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script type="module" src="film.js"></script>
+</body>
+</html>

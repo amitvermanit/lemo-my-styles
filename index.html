@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemo My Styles: film styles for Claude Code</title>
+<meta name="description" content="Three code-rendered film styles for Claude Code, built on Lemo-Opuscar: Desi Toy Cartoon 3D, Pastel Lab Explainer and Highlighter Explainer.">
+<meta property="og:image" content="plugin/skills/highlighter-explainer/style/test.jpg">
+<style>
+  :root { --ink:#1d1b26; --muted:#5d5a6b; --paper:#faf7f0; --card:#fff; --line:#e6e0d3; --accent:#ffd84d; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--paper); }
+  header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  header { padding-top: 64px; padding-bottom: 24px; }
+  h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.1; margin: 0 0 12px; }
+  h1 mark { background: linear-gradient(transparent 55%, var(--accent) 55%); color: inherit; }
+  .lead { font-size: 20px; color: var(--muted); max-width: 720px; margin: 0; }
+  h2 { font-size: 26px; margin: 56px 0 16px; }
+  .grid { display: grid; gap: 28px; }
+  .style { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; align-items: center; }
+  .style img, .style video { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; display: block; background: #ddd; }
+  .style h3 { margin: 0; font-size: 24px; }
+  .cn { color: var(--muted); font-size: 16px; margin: 2px 0 10px; }
+  .slug { font: 14px ui-monospace, Consolas, monospace; background: #f1ede4; padding: 2px 8px; border-radius: 6px; }
+  .base { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .btns { margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 15px; border: 2px solid var(--ink); color: var(--ink); }
+  .btn.primary { background: var(--ink); color: #fff; }
+  pre { background: #1d1b26; color: #f5f1e6; padding: 18px 20px; border-radius: 12px; overflow-x: auto; font-size: 15px; }
+  code { font-family: ui-monospace, Consolas, monospace; }
+  footer { color: var(--muted); font-size: 14px; padding-top: 40px; padding-bottom: 56px; }
+  a { color: inherit; }
+  @media (max-width: 760px) { .style { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lemo <mark>My Styles</mark></h1>
+  <p class="lead">Three film styles for Claude Code. Ask your agent for a video in one of them and it writes, draws, scores and renders the film entirely in code: no AI-generated video or images. Built on <a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a>.</p>
+</header>
+
+<main>
+  <h2>The styles</h2>
+  <div class="grid">
+
+    <section class="style">
+      <video src="plugin/skills/highlighter-explainer/style/test.mp4" poster="plugin/skills/highlighter-explainer/style/test.jpg" controls preload="none" playsinline></video>
+      <div>
+        <h3>Highlighter Explainer</h3>
+        <div class="cn">荧光笔解说 · <span class="slug">highlighter-explainer</span></div>
+        <p>A flat editorial explainer on cream paper: yellow-highlighted headlines, ink-outlined cards with hard shadows, a red pen that circles and stamps the key fact, and a ticker band along the bottom. For news, policy and numbers, in English or Hindi.</p>
+        <div class="base">Technique base: Broadcast News Package · borrows Marker on Paper, Data Storytelling</div>
+        <div class="btns">
+          <a class="btn" href="https://github.com/amitvermanit/lemo-my-styles/tree/main/plugin/skills/highlighter-explainer">Skill</a>
+          <a class="btn" href="https://github.com/amitvermanit/lemo-my-styles/blob/main/plugin/skills/highlighter-explainer/style/STYLE.md">STYLE.md</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="style">
+      <a href="https://youtu.be/qzw7CWTf6rI"><img src="plugin/skills/pastel-lab/style/test.jpg" alt="Pastel Lab Explainer demo poster: How DNS finds a website" loading="lazy"></a>
+      <div>
+        <h3>Pastel Lab Explainer</h3>
+        <div class="cn">粉彩实验室讲解 · <span class="slug">pastel-lab</span></div>
+        <p>Bright, calm higher-education lessons on a pastel stage. A keyed green-screen presenter opens, then real or drawn phone and laptop screens, step-by-step diagrams and kinetic key words carry the lesson, each change landing on the spoken phrase.</p>
+        <div class="base">Technique base: Mascot Screencast</div>
+        <div class="btns">
+          <a class="btn primary" href="https://youtu.be/qzw7CWTf6rI">Watch on YouTube</a>
+          <a class="btn" href="https://github.com/amitvermanit/lemo-my-styles/tree/main/plugin/skills/pastel-lab">Skill</a>
+          <a class="btn" href="https://github.com/amitvermanit/lemo-my-styles/blob/main/plugin/skills/pastel-lab/style/STYLE.md">STYLE.md</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="style">
+      <a href="https://www.instagram.com/reel/DgXi-04Moba/"><img src="plugin/skills/desi-toy-3d/style/test.jpg" alt="Desi Toy Cartoon 3D demo poster" loading="lazy"></a>
+      <div>
+        <h3>Desi Toy Cartoon 3D</h3>
+        <div class="cn">印度乡村玩具卡通3D · <span class="slug">desi-toy-3d</span></div>
+        <p>Rounded toy-like 3D characters in a sunlit Indian village, shot and cut like a music video, with comic speech bubbles. Built in three.js. Home of the <em>MOMO vs NAYU</em> series.</p>
+        <div class="base">Technique base: Brick Toy</div>
+        <div class="btns">
+          <a class="btn primary" href="https://www.instagram.com/reel/DgXi-04Moba/">Watch on Instagram</a>
+          <a class="btn" href="https://github.com/amitvermanit/lemo-my-styles/tree/main/plugin/skills/desi-toy-3d">Skill</a>
+          <a class="btn" href="https://github.com/amitvermanit/lemo-my-styles/blob/main/plugin/skills/desi-toy-3d/style/STYLE.md">STYLE.md</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <h2>Install</h2>
+  <p>You need Claude Code, Git, Node.js 18+, FFmpeg and Python 3.11+. In your terminal:</p>
+<pre><code>claude plugin marketplace add amitvermanit/lemo-my-styles
+claude plugin install lemo-my-styles@amitvermanit</code></pre>
+  <p>Then start Claude Code in the folder for your film and ask, for example: <em>"Make a Highlighter Explainer on why India uses one time zone, in Hindi."</em> On first use each skill downloads the Lemo-Opuscar library to <code>~/lemo-opuscar</code>.</p>
+</main>
+
+<footer>
+  Built on <a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a> by Lemomo (LemoLab). Code MIT; style guides, pictures and films CC BY-NC 4.0. ·
+  <a href="https://github.com/amitvermanit/lemo-my-styles">GitHub</a>
+</footer>
+</body>
+</html>

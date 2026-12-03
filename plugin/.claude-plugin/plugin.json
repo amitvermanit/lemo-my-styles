@@ -1,0 +1,9 @@
+{
+  "name": "lemo-my-styles",
+  "version": "1.0.0",
+  "description": "Three code-rendered film styles for Claude Code, built on Lemo-Opuscar: Desi Toy Cartoon 3D, Pastel Lab Explainer and Highlighter Explainer.",
+  "author": { "name": "amitvermanit", "url": "https://github.com/amitvermanit" },
+  "homepage": "https://amitvermanit.github.io/lemo-my-styles/",
+  "repository": "https://github.com/amitvermanit/lemo-my-styles",
+  "license": "MIT AND CC-BY-NC-4.0"
+}

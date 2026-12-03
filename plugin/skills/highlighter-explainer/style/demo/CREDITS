@@ -1,0 +1,6 @@
+Highlighter Explainer demo — "Why India runs on one clock"
+
+Font: Poppins 500/600/800 (Latin + Devanagari subsets), (c) 2020 The Poppins Project Authors, SIL Open Font License 1.1 — fonts/OFL.txt. From Google Fonts.
+Code: index.html, main.js, mix.py are new; they import core/lib.js and core/audio/sfx.py from Lemo-Opuscar (MIT License, github.com/lemomo-ai/lemo-opuscar), used under its MIT notice.
+Music and sound effects: synthesized in mix.py; no samples.
+Facts: see FACTS.md.

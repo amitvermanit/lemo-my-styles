@@ -1,0 +1,42 @@
+Lemo My Styles
+Copyright (c) 2026 amitvermanit
+https://github.com/amitvermanit/lemo-my-styles
+
+Built on Lemo-Opuscar, Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab
+https://github.com/lemomo-ai/lemo-opuscar
+
+This repository is under two licences, file by file:
+
+1. Code: every file that is not named in 2 or 3 below (JavaScript, HTML, Python, shell scripts,
+   JSON, CREDITS) is under the MIT License, below. Code adapted from Lemo-Opuscar also keeps
+   Lemo-Opuscar's copyright notice, as listed in each demo's CREDITS.
+
+2. Docs, pictures and films: every Markdown file (*.md), every picture (*.jpg) and every
+   film (*.mp4) is under the Creative Commons Attribution-NonCommercial 4.0 International
+   licence (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/
+   The style guides are adapted from Lemo-Opuscar's style prompts, which are under the same
+   licence. Credit: "Lemo My Styles by amitvermanit, built on Lemo-Opuscar by Lemomo (LemoLab)".
+
+3. Fonts in the demo folders are under the SIL Open Font License 1.1; the licence text sits
+   next to each font (OFL.txt, OFL-Baloo2.txt).
+
+Films that you make with these styles are your own.
+
+---
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.

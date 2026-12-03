@@ -1,0 +1,17 @@
+{
+  "name": "amitvermanit",
+  "owner": {
+    "name": "amitvermanit",
+    "url": "https://github.com/amitvermanit"
+  },
+  "metadata": {
+    "description": "Film styles for coding agents, made with the Lemo-Opuscar library."
+  },
+  "plugins": [
+    {
+      "name": "lemo-my-styles",
+      "source": "./plugin",
+      "description": "Three code-rendered film styles: Desi Toy Cartoon 3D, Pastel Lab Explainer and Highlighter Explainer."
+    }
+  ]
+}
